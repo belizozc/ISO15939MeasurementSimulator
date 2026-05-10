@@ -24,4 +24,3 @@ java -cp src Main
 
 Screenshots:
 images.png
-é
